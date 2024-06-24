@@ -27,30 +27,23 @@
 
 ## 하위 컴포넌트
 
-* Button
-  * 기능
-* Label
-  * 기능
-* Textarea
-  * 기능
-* Inputs
-  * Date
-    * 기능
-      * 연, 월, 일 따로 입력
-  * Email
-    * 기능
-  * Image
-    * 기능
-      * 이미지 선택하면 프리뷰
-  * Number
-    * 기능
-  * Password
-    * 기능
-  * Select
-    * 기능
-      * search 가능한지 여부를 prop으로 판단
-  * Text
-    * 기능
+### Button
+
+### Label
+
+### Textarea
+
+### Inputs
+* Date
+  * 연, 월, 일 따로 입력
+* Email
+* Image
+  * 이미지 선택하면 프리뷰
+* Number
+* Password
+* Select
+  * search 가능한지 여부를 prop으로 판단
+* Text
 
 # Footer
 
