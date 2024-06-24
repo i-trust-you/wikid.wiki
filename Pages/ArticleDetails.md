@@ -1,5 +1,9 @@
 # 게시글 상세 페이지 (/boards/{boardId})
 
+## 주소
+
+**/boards/{boardId}**
+
 ## 담당자
 
 미정

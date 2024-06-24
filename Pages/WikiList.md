@@ -1,4 +1,8 @@
-# 위키 목록 (/wikilist)
+# Wiki List
+
+## 주소
+
+**/wikilist**
 
 ## 담당자
 

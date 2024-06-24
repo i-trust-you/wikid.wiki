@@ -1,4 +1,4 @@
-# 폼 입력 숫자
+# Form Input Number
 
 ## 기능
 

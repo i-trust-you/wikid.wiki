@@ -1,4 +1,4 @@
-# 폼 입력 텍스트
+# Form Input Text
 
 ## 기능
 

@@ -1,4 +1,8 @@
-# 내 위키 페이지 (/wiki/{code})
+# My Wiki
+
+## 주소
+
+**/wiki/{code}**
 
 ## 담당자
 

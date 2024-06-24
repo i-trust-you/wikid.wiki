@@ -1,4 +1,4 @@
-# 폼 입력 이미지
+# Form Input Image
 
 ## 기능
 

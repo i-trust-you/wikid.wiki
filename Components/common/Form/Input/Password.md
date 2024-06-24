@@ -1,4 +1,4 @@
-# 폼 입력 비밀번호
+# Form Input Password
 
 ## 기능
 
