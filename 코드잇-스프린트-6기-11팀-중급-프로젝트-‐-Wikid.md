@@ -1,10 +1,8 @@
-# Home
+# [위키드 프로젝트](https://wikid.netlify.app/)
 
 코드잇 스프린트 6기 11팀 중급 프로젝트 - Wikid
 
 > 본 위키는 프로젝트 수행에 필요한 정보들을 관리하고자 개설되었습니다.
-
-# [위키드 프로젝트](https://wikid.netlify.app/)
 
 <details open>
   <summary>자료들</summary>
