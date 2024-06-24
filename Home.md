@@ -6,7 +6,7 @@
 
 # [위키드 프로젝트](https://wikid.netlify.app/)
 
-<details>
+<details open>
   <summary>자료들</summary>
   <ul>
     <li>
